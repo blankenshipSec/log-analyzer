@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 .env
 .groupedtimelineinclude
+*.txt
+report.txt
