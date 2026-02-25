@@ -5,3 +5,4 @@ __pycache__/
 .groupedtimelineinclude
 *.txt
 report.txt
+sample_auth.log
