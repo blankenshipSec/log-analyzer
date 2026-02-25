@@ -1,0 +1,19 @@
+Log Analysis Report
+==================================================
+File Analyzed: sample_auth.log
+Log Type:      linux
+Date:          2026-02-25 00:34:55
+Total Alerts:  3
+==================================================
+
+SECURITY ALERTS
+--------------------------------------------------
+[CRITICAL] Brute Force Attack Detected
+  IP 192.168.1.100 made 6 failed login attempts targeting users: root
+
+[HIGH] Successful Login After Failures
+  IP 192.168.1.100 successfully logged in as 'root' after previous failures at Feb 24 10:01:07
+
+[MEDIUM] Invalid User Login Attempts
+  IP 10.0.0.5 attempted 1 logins with invalid usernames
+
